@@ -1,5 +1,4 @@
-# Task Postings
-New Tasks are posted here. Once these tasks are completed, they will be ticked off. 
+New jobs are posted here. Once these tasks are completed, they will be ticked off. 
 
 ### 7th October 2018
 - [x] Improving the notes form
